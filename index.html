@@ -69,13 +69,13 @@ h2{font-size:clamp(30px,7vw,44px);color:var(--dourado);text-align:center;margin-
 </style>
 </head>
 <body>
-<audio id="musica" src="audio/gema-carioca-fundo.mp3" loop preload="none"></audio>
+<audio id="musica" src="audio/a-causa-fundo.mp3" loop preload="none"></audio>
 <header class="capa"><div class="wrap">
 <p class="alma">Música com alma carioca</p>
 <h1>SAMBOSSA <span>RIO</span></h1>
 <p class="generos">Bossa Nova • MPB • Samba Raiz</p>
 <p class="anos">11 anos de trajetória — Blumenau/SC e região</p>
-<button id="botao-som" aria-pressed="false"><span id="som-titulo">♪ Ouvir música</span><small id="som-detalhe">“Gema Carioca”, de Max Bularque</small></button>
+<button id="botao-som" aria-pressed="false"><span id="som-titulo">♪ Ouvir música</span><small id="som-detalhe">“A CAUSA”, de Max Bularque</small></button>
 <figure class="foto"><img src="img/banda-restaurante.jpg" alt="Os quatro músicos do Sambossa Rio de camiseta branca e chapéu"></figure>
 <div class="botoes">
 <a class="btn btn-zap" href="https://wa.me/5547999790478?text=Ol%C3%A1!%20Quero%20contratar%20o%20Sambossa%20Rio%20para%20um%20show.%20Pode%20me%20passar%20mais%20informa%C3%A7%C3%B5es%3F">Contratar pelo WhatsApp</a>
@@ -183,13 +183,13 @@ h2{font-size:clamp(30px,7vw,44px);color:var(--dourado);text-align:center;margin-
     botao.classList.add('tocando');
     botao.setAttribute('aria-pressed', 'true');
     titulo.textContent = '♪ Pausar música';
-    detalhe.textContent = 'Tocando “Gema Carioca” — toque para desligar';
+    detalhe.textContent = 'Tocando “A CAUSA” — toque para desligar';
   }
   function mostrarParado() {
     botao.classList.remove('tocando');
     botao.setAttribute('aria-pressed', 'false');
     titulo.textContent = '♪ Ouvir música';
-    detalhe.textContent = '“Gema Carioca”, de Max Bularque';
+    detalhe.textContent = '“A CAUSA”, de Max Bularque';
   }
   function tocar() {
     musica.volume = 0;
