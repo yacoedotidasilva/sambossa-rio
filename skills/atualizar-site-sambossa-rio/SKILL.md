@@ -1,6 +1,6 @@
 ---
 name: atualizar-site-sambossa-rio
-description: Atualizar o site do Sambossa Rio e a página de links no GitHub Pages: trocar música de entrada, postar vídeo, alterar textos, fotos e links, sempre com aprovação de Max antes de publicar.
+description: "Atualizar o site do Sambossa Rio e a página de links no GitHub Pages: trocar música de entrada, postar vídeo, alterar textos, fotos e links, sempre com aprovação de Max antes de publicar."
 ---
 
 # Atualizar o site do Sambossa Rio
